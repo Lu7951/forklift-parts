@@ -78,6 +78,7 @@ nav a:hover { color: var(--orange-dark); }
 .product-image { height: 230px; background: linear-gradient(145deg, #f7f8f7, #edf0ee); position: relative; display: grid; place-items: center; overflow: hidden; }
 .product-image:after { content: ""; position: absolute; width: 170px; height: 1px; background: #d8ddda; bottom: 25px; box-shadow: 0 7px 12px rgba(0,0,0,.12); }
 .product-art { width: 205px; position: relative; z-index: 2; }
+.catalog-photo { object-fit: contain; padding: 14px; z-index: 2; }
 .tag { position: absolute; z-index: 3; left: 13px; top: 13px; background: #fff; border: 1px solid #e4e7e5; color: #768180; padding: 6px 8px; text-transform: uppercase; letter-spacing: .7px; font-size: 8px; font-weight: 900; }
 .product-info { padding: 17px 18px 16px; }
 .product-info > small { color: var(--orange-dark); text-transform: uppercase; letter-spacing: 1px; font-size: 9px; font-weight: 900; }
