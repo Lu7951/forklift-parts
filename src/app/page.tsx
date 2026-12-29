@@ -218,7 +218,14 @@ export default function Home() {
       <footer id="about">
         <div className="shell footer-inner">
           <div className="brand footer-brand"><span className="brand-mark"><span /></span><span><strong>FORKLIFT</strong><small>PARTS SUPPLY</small></span></div>
-          <p>Professional forklift fuel system parts, sourced for global workshops and fleet operators.</p>
+          <div className="footer-contact">
+            <strong>孙考亮</strong>
+            <span>河北祖克机械配件有限公司</span>
+            <small>HEBEI ZUKE MACHINERY PARTS CO., LTD.</small>
+            <a href="tel:+8613700395955">Mobile: +86 13700395955</a>
+            <a href="https://wa.me/8618906717114" target="_blank" rel="noreferrer">WeChat / WhatsApp: +86 18906717114</a>
+            <a href="mailto:lihong65116398@163.com">Email: lihong65116398@163.com</a>
+          </div>
           <button onClick={() => openQuote()}>Request a quote <span>→</span></button>
         </div>
       </footer>
