@@ -16,16 +16,10 @@ type Product = {
   price: string;
   tag: string;
   icon: string;
-  image?: string;
+  image: string;
 };
 
 const products: Product[] = [
-  { name: "Toyota 4Y Fuel Supply Pump", sku: "TY-4Y-FSP", brand: "Toyota", model: "5FD / 7FD", price: "$186.00", tag: "OEM Compatible", icon: "pump" },
-  { name: "Mitsubishi S4S Injection Pump", sku: "MI-S4S-IP", brand: "Mitsubishi", model: "S4S / FD20", price: "$342.00", tag: "Rebuilt", icon: "filter" },
-  { name: "Komatsu 4D94 Fuel Pump", sku: "KO-4D94-FP", brand: "Komatsu", model: "4D94 / FG25", price: "$265.00", tag: "Fast shipping", icon: "pump" },
-  { name: "Nissan H20-II Supply Pump", sku: "NI-H20-SP", brand: "Nissan", model: "H20-II", price: "$198.00", tag: "OEM Compatible", icon: "filter" },
-  { name: "TCM K15 Fuel Injection Pump", sku: "TC-K15-IP", brand: "TCM", model: "K15 / FG20", price: "$224.00", tag: "New", icon: "pump" },
-  { name: "Toyota 1DZ Feed Pump", sku: "TY-1DZ-FP", brand: "Toyota", model: "1DZ / 7FD", price: "$154.00", tag: "OEM Compatible", icon: "filter" },
   { name: "Part 32630-23330-71", sku: "32630-23330-71", brand: "Part", model: "32630-23330-71", price: "Ask for quote", tag: "Product photo", icon: "pump", image: "/products/TOYOTA/32630-23330-71.jpg" },
   ...(photoProducts as Product[]),
 ];
@@ -170,18 +164,14 @@ export default function Home() {
             <article className="product-card" key={product.image ?? product.sku}>
               <div className="product-image">
                 <span className="tag">{product.tag}</span>
-                {product.image ? (
-                  <Image
-                    alt={`${product.name} product photo`}
-                    className="catalog-photo"
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 33vw"
-                    src={`${publicBasePath}${product.image}`}
-                    unoptimized
-                  />
-                ) : (
-                  <PumpIllustration type={product.icon} />
-                )}
+                <Image
+                  alt={`${product.name} product photo`}
+                  className="catalog-photo"
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 33vw"
+                  src={`${publicBasePath}${product.image}`}
+                  unoptimized
+                />
               </div>
               <div className="product-info">
                 <small>{product.brand} / {product.model}</small>
