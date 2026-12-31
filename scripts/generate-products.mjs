@@ -13,7 +13,6 @@ const brandNames = {
   KOMATSU: "Komatsu",
   NISSAN: "Nissan",
   TCM: "TCM",
-  LINDE: "Linde",
 };
 
 // Images already used by hand-written products in src/app/page.tsx

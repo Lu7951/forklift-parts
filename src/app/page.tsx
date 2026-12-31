@@ -4,7 +4,7 @@ import Image from "next/image";
 import { FormEvent, useMemo, useState } from "react";
 import photoProducts from "@/data/photo-products.json";
 
-const defaultBrands = ["Toyota", "Mitsubishi", "Komatsu", "Nissan", "TCM", "Linde"];
+const defaultBrands = ["Toyota", "Mitsubishi", "Komatsu", "Nissan", "TCM"];
 
 const publicBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
