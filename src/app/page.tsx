@@ -79,11 +79,6 @@ export default function Home() {
               <a className="primary" href="#parts">Browse Transmission Charging Pumps <span>→</span></a>
               <button className="secondary" onClick={() => openQuote()}>Parts identification <span>?</span></button>
             </div>
-            <div className="trust-row">
-              <span><b>24h</b> Quote response</span>
-              <span><b>50+</b> Markets served</span>
-              <span><b>1 year</b> Warranty</span>
-            </div>
           </div>
           <div className="hero-visual" aria-label="Transmission charging pump product photos">
             <div className="technical-ring ring-one" />
@@ -99,7 +94,6 @@ export default function Home() {
               />
             </div>
             <div className="status-card"><span className="status-dot" /><div><small>In stock</small><strong>Ships in 24–48h</strong></div></div>
-            <div className="sku-card"><small>Popular fitment</small><strong>Toyota · 4Y</strong></div>
           </div>
         </div>
       </section>
