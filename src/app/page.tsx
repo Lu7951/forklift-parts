@@ -25,7 +25,7 @@ const products: Product[] = [
   { name: "Nissan H20-II Supply Pump", sku: "NI-H20-SP", brand: "Nissan", model: "H20-II", price: "$198.00", tag: "OEM Compatible", icon: "filter" },
   { name: "TCM K15 Fuel Injection Pump", sku: "TC-K15-IP", brand: "TCM", model: "K15 / FG20", price: "$224.00", tag: "New", icon: "pump" },
   { name: "Toyota 1DZ Feed Pump", sku: "TY-1DZ-FP", brand: "Toyota", model: "1DZ / 7FD", price: "$154.00", tag: "OEM Compatible", icon: "filter" },
-  { name: "Part 32630-23330-71", sku: "32630-23330-71", brand: "Part", model: "32630-23330-71", price: "Ask for quote", tag: "Product photo", icon: "pump", image: "/products/32630-23330-71.jpg" },
+  { name: "Part 32630-23330-71", sku: "32630-23330-71", brand: "Part", model: "32630-23330-71", price: "Ask for quote", tag: "Product photo", icon: "pump", image: "/products/TOYOTA/32630-23330-71.jpg" },
 ];
 
 function PumpIllustration({ type = "pump" }: { type?: string }) {
