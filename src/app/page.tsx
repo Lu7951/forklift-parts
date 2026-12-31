@@ -26,48 +26,6 @@ const products: Product[] = [
 
 const brands = Array.from(new Set([...defaultBrands, ...products.map((product) => product.brand)]));
 
-function PumpIllustration({ type = "pump" }: { type?: string }) {
-  return (
-    <svg viewBox="0 0 260 210" aria-hidden="true" className="product-art">
-      <defs>
-        <linearGradient id="metal" x1="0" x2="1">
-          <stop stopColor="#adb6bc" />
-          <stop offset=".45" stopColor="#eef1f2" />
-          <stop offset="1" stopColor="#89939a" />
-        </linearGradient>
-        <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1">
-          <stop stopColor="#39434a" />
-          <stop offset="1" stopColor="#171d21" />
-        </linearGradient>
-      </defs>
-      <ellipse cx="130" cy="177" rx="82" ry="12" fill="#dfe4e6" />
-      {type === "filter" ? (
-        <>
-          <rect x="62" y="46" width="136" height="112" rx="18" fill="url(#dark)" />
-          <rect x="82" y="58" width="96" height="88" rx="10" fill="url(#metal)" />
-          {[91, 112, 133, 154].map((x) => (
-            <g key={x}><rect x={x} y="68" width="10" height="68" rx="5" fill="#77858c" /><circle cx={x + 5} cy="76" r="3" fill="#cfd6d9" /></g>
-          ))}
-          <rect x="94" y="30" width="72" height="23" rx="8" fill="#252d32" />
-          <rect x="104" y="22" width="52" height="14" rx="7" fill="url(#metal)" />
-        </>
-      ) : (
-        <>
-          <rect x="69" y="52" width="122" height="104" rx="24" fill="url(#dark)" />
-          <circle cx="130" cy="104" r="43" fill="url(#metal)" />
-          <circle cx="130" cy="104" r="29" fill="#30383d" />
-          <circle cx="130" cy="104" r="9" fill="#d99a42" />
-          <rect x="113" y="31" width="34" height="29" rx="8" fill="url(#metal)" />
-          <rect x="43" y="83" width="43" height="18" rx="8" fill="url(#metal)" />
-          <rect x="174" y="83" width="46" height="18" rx="8" fill="url(#metal)" />
-          {[79, 181].map((x) => <circle key={x} cx={x} cy="50" r="8" fill="#6d777c" />)}
-          <rect x="101" y="146" width="58" height="19" rx="7" fill="#252d32" />
-        </>
-      )}
-    </svg>
-  );
-}
-
 export default function Home() {
   const [activeBrand, setActiveBrand] = useState("All");
   const [query, setQuery] = useState("");
@@ -127,10 +85,19 @@ export default function Home() {
               <span><b>1 year</b> Warranty</span>
             </div>
           </div>
-          <div className="hero-visual" aria-label="Fuel pump product illustration">
+          <div className="hero-visual" aria-label="Transmission charging pump product photos">
             <div className="technical-ring ring-one" />
             <div className="technical-ring ring-two" />
-            <div className="hero-pump"><PumpIllustration /></div>
+            <div className="hero-pump">
+              <Image
+                alt="Transmission charging pumps 31340-40K00 and 32560-23330-71"
+                className="hero-pump-photo"
+                fill
+                sizes="(max-width: 640px) 280px, 520px"
+                src={`${publicBasePath}/hero-pumps.jpg`}
+                unoptimized
+              />
+            </div>
             <div className="status-card"><span className="status-dot" /><div><small>In stock</small><strong>Ships in 24–48h</strong></div></div>
             <div className="sku-card"><small>Popular fitment</small><strong>Toyota · 4Y</strong></div>
           </div>
