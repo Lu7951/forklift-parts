@@ -76,7 +76,7 @@ export default function Home() {
             <h1>Transmission Charging Pump<br /><em>Ready to ship.</em></h1>
             <p>Quality fuel system parts for major forklift brands, backed by expert fitment support and worldwide delivery.</p>
             <div className="hero-actions">
-              <a className="primary" href="#parts">Browse fuel pumps <span>→</span></a>
+              <a className="primary" href="#parts">Browse Transmission Charging Pumps <span>→</span></a>
               <button className="secondary" onClick={() => openQuote()}>Parts identification <span>?</span></button>
             </div>
             <div className="trust-row">
