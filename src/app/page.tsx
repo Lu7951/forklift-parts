@@ -121,7 +121,7 @@ export default function Home() {
         <div className="shell hero-inner">
           <div className="hero-copy">
             <div className="eyebrow"><span /> Global forklift parts specialist</div>
-            <h1>Reliable fuel pumps.<br /><em>Ready to ship.</em></h1>
+            <h1>Transmission Charging Pump<br /><em>Ready to ship.</em></h1>
             <p>Quality fuel system parts for major forklift brands, backed by expert fitment support and worldwide delivery.</p>
             <div className="hero-actions">
               <a className="primary" href="#parts">Browse fuel pumps <span>→</span></a>
