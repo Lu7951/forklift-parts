@@ -115,7 +115,7 @@ export default function Home() {
 
       <section className="catalog shell" id="parts">
         <div className="section-heading">
-          <div><span className="kicker">Product catalog</span><h2>Fuel pumps & supply pumps</h2></div>
+          <div><span className="kicker">Product catalog</span><h2>Transmission Charging Pumps</h2></div>
           <div className="search-box">
             <span>⌕</span>
             <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search by part or model..." />
