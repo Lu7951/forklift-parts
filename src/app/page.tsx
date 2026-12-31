@@ -2,8 +2,9 @@
 
 import Image from "next/image";
 import { FormEvent, useMemo, useState } from "react";
+import photoProducts from "@/data/photo-products.json";
 
-const brands = ["Toyota", "Mitsubishi", "Komatsu", "Nissan", "TCM", "Linde"];
+const defaultBrands = ["Toyota", "Mitsubishi", "Komatsu", "Nissan", "TCM", "Linde"];
 
 const publicBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -26,7 +27,10 @@ const products: Product[] = [
   { name: "TCM K15 Fuel Injection Pump", sku: "TC-K15-IP", brand: "TCM", model: "K15 / FG20", price: "$224.00", tag: "New", icon: "pump" },
   { name: "Toyota 1DZ Feed Pump", sku: "TY-1DZ-FP", brand: "Toyota", model: "1DZ / 7FD", price: "$154.00", tag: "OEM Compatible", icon: "filter" },
   { name: "Part 32630-23330-71", sku: "32630-23330-71", brand: "Part", model: "32630-23330-71", price: "Ask for quote", tag: "Product photo", icon: "pump", image: "/products/TOYOTA/32630-23330-71.jpg" },
+  ...(photoProducts as Product[]),
 ];
+
+const brands = Array.from(new Set([...defaultBrands, ...products.map((product) => product.brand)]));
 
 function PumpIllustration({ type = "pump" }: { type?: string }) {
   return (
@@ -157,13 +161,13 @@ export default function Home() {
           </div>
         </div>
         <div className="filters" role="group" aria-label="Filter by brand">
-          {["All", "Toyota", "Mitsubishi", "Komatsu", "Nissan", "TCM"].map((brand) => (
+          {["All", ...brands].map((brand) => (
             <button key={brand} className={activeBrand === brand ? "active" : ""} onClick={() => setActiveBrand(brand)}>{brand}</button>
           ))}
         </div>
         <div className="product-grid">
           {filtered.map((product) => (
-            <article className="product-card" key={product.sku}>
+            <article className="product-card" key={product.image ?? product.sku}>
               <div className="product-image">
                 <span className="tag">{product.tag}</span>
                 {product.image ? (
