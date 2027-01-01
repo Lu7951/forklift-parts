@@ -26,6 +26,13 @@ const products: Product[] = [
 
 const brands = Array.from(new Set([...defaultBrands, ...products.map((product) => product.brand)]));
 
+const categories = Array.from(new Set((photoProducts as Product[]).map((item) => item.brand)))
+  .sort((a, b) => defaultBrands.indexOf(a) - defaultBrands.indexOf(b))
+  .map((brand) => {
+    const items = (photoProducts as Product[]).filter((item) => item.brand === brand);
+    return { brand, count: items.length, image: items[0]?.image ?? "" };
+  });
+
 export default function Home() {
   const [activeBrand, setActiveBrand] = useState("All");
   const [query, setQuery] = useState("");
@@ -60,8 +67,9 @@ export default function Home() {
           </a>
           <nav aria-label="Main navigation">
             <a href="#parts">Parts</a>
+            <a href="#categories">Categories</a>
             <a href="#brands">Brands</a>
-            <a href="#support">Support</a>
+            <a href="#support">Why us</a>
             <a href="#about">About</a>
           </nav>
           <button className="quote-button" onClick={() => openQuote()}>Request a Quote <span>→</span></button>
@@ -103,6 +111,38 @@ export default function Home() {
           <p>Trusted parts for leading brands</p>
           <div className="brand-list">
             {brands.map((brand) => <button key={brand} onClick={() => { setActiveBrand(brand); document.getElementById("parts")?.scrollIntoView({ behavior: "smooth" }); }}>{brand}</button>)}
+          </div>
+        </div>
+      </section>
+
+      <section className="categories" id="categories">
+        <div className="shell">
+          <div className="section-heading">
+            <div><span className="kicker">Product categories</span><h2>Shop by forklift brand</h2></div>
+            <p className="section-sub">Find the right transmission charging pump quickly by your forklift brand.</p>
+          </div>
+          <div className="category-grid">
+            {categories.map((category) => (
+              <button key={category.brand} className="category-card" onClick={() => { setActiveBrand(category.brand); document.getElementById("parts")?.scrollIntoView({ behavior: "smooth" }); }}>
+                <div className="category-image">
+                  {category.image && (
+                    <Image
+                      alt={`${category.brand} parts`}
+                      className="catalog-photo"
+                      fill
+                      sizes="(max-width: 640px) 50vw, 220px"
+                      src={`${publicBasePath}${category.image}`}
+                      unoptimized
+                    />
+                  )}
+                </div>
+                <div className="category-info">
+                  <strong>{category.brand}</strong>
+                  <small>{category.count} parts</small>
+                  <span>View parts →</span>
+                </div>
+              </button>
+            ))}
           </div>
         </div>
       </section>
@@ -150,23 +190,47 @@ export default function Home() {
       </section>
 
       <section className="support shell" id="support">
-        <div className="support-card">
-          <span className="support-number">01</span>
-          <div className="support-icon">✓</div>
-          <h3>Verified fitment</h3>
-          <p>Match by engine, chassis, and OE number to avoid costly downtime.</p>
+        <div className="section-heading support-head">
+          <div><span className="kicker">Why choose us</span><h2>Parts you can rely on</h2></div>
+          <p className="section-sub">Quality parts, fast quoting and fitment support for forklift operators worldwide.</p>
         </div>
-        <div className="support-card">
-          <span className="support-number">02</span>
-          <div className="support-icon">↗</div>
-          <h3>Worldwide dispatch</h3>
-          <p>Fast export packing and dependable international shipping options.</p>
-        </div>
-        <div className="support-card">
-          <span className="support-number">03</span>
-          <div className="support-icon">◎</div>
-          <h3>Technical support</h3>
-          <p>Talk to a parts specialist before you order for the right specification.</p>
+        <div className="support-grid">
+          <div className="support-card">
+            <span className="support-number">01</span>
+            <div className="support-icon">✓</div>
+            <h3>Quality tested</h3>
+            <p>Every part is checked for fitment and reliability before it leaves our warehouse.</p>
+          </div>
+          <div className="support-card">
+            <span className="support-number">02</span>
+            <div className="support-icon">↗</div>
+            <h3>Worldwide delivery</h3>
+            <p>Export-ready packing and dependable shipping to forklift markets around the world.</p>
+          </div>
+          <div className="support-card">
+            <span className="support-number">03</span>
+            <div className="support-icon">◎</div>
+            <h3>Fitment support</h3>
+            <p>Confirm the right part by OE number, engine or forklift model before ordering.</p>
+          </div>
+          <div className="support-card">
+            <span className="support-number">04</span>
+            <div className="support-icon">⬢</div>
+            <h3>Full brand coverage</h3>
+            <p>Transmission charging pumps for Toyota, Mitsubishi, Komatsu, Nissan and TCM.</p>
+          </div>
+          <div className="support-card">
+            <span className="support-number">05</span>
+            <div className="support-icon">✦</div>
+            <h3>Direct supplier</h3>
+            <p>Work directly with Hebei Zuke Machinery Parts for clear pricing and fast quotes.</p>
+          </div>
+          <div className="support-card">
+            <span className="support-number">06</span>
+            <div className="support-icon">☎</div>
+            <h3>Personal service</h3>
+            <p>Reach our team by phone, WhatsApp or email for one-to-one parts assistance.</p>
+          </div>
         </div>
       </section>
 
