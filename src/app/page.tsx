@@ -115,6 +115,26 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="forklift-showcase" aria-label="Forklift application">
+        <div className="shell forklift-showcase-inner">
+          <div className="forklift-showcase-copy">
+            <span className="kicker">Forklift application</span>
+            <h2>Built for forklift<br /><em>transmission systems.</em></h2>
+            <p>Hebei Zuke Machinery Parts Co., Ltd.</p>
+          </div>
+          <div className="forklift-showcase-image">
+            <Image
+              alt="Forklift with transmission charging pump"
+              className="forklift-cutout"
+              fill
+              sizes="(max-width: 900px) 100vw, 58vw"
+              src={`${publicBasePath}/forklift-transmission.webp`}
+              unoptimized
+            />
+          </div>
+        </div>
+      </section>
+
       <section className="categories" id="categories">
         <div className="shell">
           <div className="section-heading">
