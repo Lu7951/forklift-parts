@@ -102,6 +102,15 @@ nav a:hover { color: var(--orange-dark); }
 .support-icon { width: 42px; height: 42px; background: #f2ede6; color: var(--orange-dark); display: grid; place-items: center; font-weight: 900; border-radius: 50%; }
 .support-card h3 { margin: 20px 0 8px; font-size: 17px; }
 .support-card p { color: #7a8585; line-height: 1.55; font-size: 13px; max-width: 280px; }
+.about { background: #f6f7f5; border-top: 1px solid #e8ebe8; padding: 70px 0 75px; }
+.about-head { margin-bottom: 28px; align-items: end; }
+.about-head h2 { font-size: 32px; letter-spacing: -.8px; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.about-panel { background: #fff; border: 1px solid #e3e6e4; padding: 28px 30px; }
+.about-label { display: block; color: var(--orange-dark); text-transform: uppercase; letter-spacing: 1.8px; font-size: 10px; font-weight: 900; margin-bottom: 16px; }
+.about-panel p { color: #5b6769; font-size: 14px; line-height: 1.9; margin: 0 0 14px; }
+.about-panel:first-child p { font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif; }
+.about-slogan { margin-top: 20px; padding-top: 16px; border-top: 1px solid #edf0ee; color: var(--ink); font-size: 15px; font-weight: 900; letter-spacing: 1px; }
 footer { background: #1b2528; color: #fff; }
 .footer-inner { height: 140px; display: flex; align-items: center; gap: 35px; }
 .footer-brand { color: #fff; min-width: 205px; }
@@ -142,6 +151,7 @@ footer { background: #1b2528; color: #fff; }
   .category-grid { grid-template-columns: repeat(3, 1fr); }
   .product-grid { grid-template-columns: repeat(2, 1fr); }
   .support-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
   .topbar { height: 70px; }
@@ -174,6 +184,9 @@ footer { background: #1b2528; color: #fff; }
   .product-grid { grid-template-columns: 1fr; }
   .support { padding-bottom: 55px; }
   .support-grid { grid-template-columns: 1fr; }
+  .about { padding: 50px 0 55px; }
+  .about-head h2 { font-size: 25px; }
+  .about-panel { padding: 22px 20px; }
   .footer-inner { height: auto; min-height: 170px; flex-wrap: wrap; gap: 16px; padding: 25px 0; }
   .footer-contact { width: 100%; }
   .footer-inner button { width: 100%; margin: 0; }

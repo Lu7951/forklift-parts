@@ -234,7 +234,30 @@ export default function Home() {
         </div>
       </section>
 
-      <footer id="about">
+      <section className="about" id="about">
+        <div className="shell">
+          <div className="section-heading about-head">
+            <div><span className="kicker">About us</span><h2>河北祖克机械配件有限公司</h2></div>
+            <p className="section-sub">Hebei Zuke Machinery Parts Co., Ltd.</p>
+          </div>
+          <div className="about-grid">
+            <div className="about-panel">
+              <span className="about-label">公司简介</span>
+              <p>本公司是集科研，开发，生产，销售于一体的机械公司，专注各种机械总成、机械配件，液压油泵，齿轮，油缸修理包，有色金属配件，油封、O型圈等各种机械密封件以及摩擦片等工程机械配件，并拥有先进的实验检测和生产设备，产品广泛用于工程机械、汽车、叉车、船舶等各种机械厂家配套。</p>
+              <p>工厂坐落于河北省巨鹿县王虎寨工业区，依托本地成熟的机械密封产业链，开发液压传动及各种先进的工程机械配件生产工艺，公司坚持品质优先、型号齐全、现货供应的经营理念，可为客户提供标准件、非标定制、整套修理包配套服务。</p>
+              <div className="about-slogan">诚信天下　合作共赢</div>
+            </div>
+            <div className="about-panel">
+              <span className="about-label">Company profile</span>
+              <p>Hebei Zuke Machinery Parts Co., Ltd. integrates research, development, production and sales. We specialize in mechanical assemblies and components, hydraulic oil pumps, gears, cylinder repair kits, non-ferrous metal parts, oil seals, O-rings and other mechanical seals, as well as friction plates and construction machinery parts. Equipped with advanced testing and production facilities, our products are widely supplied for construction machinery, automotive, forklift and marine manufacturers.</p>
+              <p>Our factory is located in Wanghuzhai Industrial Zone, Julu County, Hebei Province. Leveraging the region&apos;s mature mechanical sealing industry chain, we develop hydraulic transmission solutions and advanced production processes for construction machinery parts. Upholding quality first, complete model coverage and ready stock, we supply standard parts, custom non-standard parts and complete repair kit packages.</p>
+              <div className="about-slogan">Integrity worldwide, win-win cooperation</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer id="contact">
         <div className="shell footer-inner">
           <div className="brand footer-brand"><span className="brand-mark"><span /></span><span><strong>FORKLIFT</strong><small>PARTS SUPPLY</small></span></div>
           <div className="footer-contact">
